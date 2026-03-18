@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15318f7cd4cf9434ba68410ec9bd8256, type: 3}
+  m_Name: Level_4
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyProfile
+  enemyPrefab: {fileID: 2511095851095899296, guid: 0d91a1e718ea6d343be4026cdffa51c6, type: 3}
+  maxHP: 100
+  attackPower: 14
+  curseChance: 0.1
+  actionType: 3
+  enemyName: Succubus
+  description: 

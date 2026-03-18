@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f52da4a5a2760de4cae6a4b6b4a82972, type: 3}
+  m_Name: DarkForestCampaign
+  m_EditorClassIdentifier: Assembly-CSharp::ThinkTank.Campaign.CampaignData
+  levels:
+  - {fileID: 11400000, guid: 1566dec1a7f2f2c4d826739b8792631a, type: 2}
+  - {fileID: 11400000, guid: 4b1886b749707024689b16b14dbd20cb, type: 2}
+  - {fileID: 11400000, guid: c42bcbf6027c91e44925a956b4cd783d, type: 2}
+  - {fileID: 11400000, guid: 3b01f7ceafd1ea849bc5b7eae4b7a72a, type: 2}
+  - {fileID: 11400000, guid: 3356617ae95692c48a46f43a48a23bdd, type: 2}
+  - {fileID: 11400000, guid: 9ca649889cc46e5498101f7dc47e804d, type: 2}
+  - {fileID: 11400000, guid: ab98dc43293c5ed4996e985ab9f52d31, type: 2}
+  - {fileID: 11400000, guid: b57338a88b9127441b3b7e61cc281b89, type: 2}

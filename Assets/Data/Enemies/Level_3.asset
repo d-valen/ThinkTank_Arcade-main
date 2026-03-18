@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15318f7cd4cf9434ba68410ec9bd8256, type: 3}
+  m_Name: Level_3
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyProfile
+  enemyPrefab: {fileID: 4907539015828445137, guid: 99384e50b27970c409ae8b0a9ec1d0f0, type: 3}
+  maxHP: 120
+  attackPower: 8
+  curseChance: 0.1
+  actionType: 0
+  enemyName: WoodGolem
+  description: 
